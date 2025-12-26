@@ -1,0 +1,112 @@
+/* Element selector */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e6f0ff;
+    margin: 0;
+}
+
+/* Heading styling */
+.heading {
+    text-align: center;
+    color: maroon;
+    font-size: 24px;
+}
+
+/* Home section */
+.home {
+    background: linear-gradient(to right, #e3f2fd, #ffffff);
+}
+
+.home-content {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.home-text {
+    flex: 1;
+}
+
+/* Images */
+.home-image img,
+.venue img {
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* Events section */
+.events {
+    background-color: #fff3cd;
+}
+
+/* List styling */
+ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+li {
+    color: darkgreen;
+    margin-bottom: 6px;
+}
+
+/* Registration section */
+.register {
+    background-color: #e8f5e9;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+.checkbox-group {
+    margin-top: 10px;
+}
+
+.checkbox-group label {
+    display: block;
+    font-weight: normal;
+}
+
+/* Button */
+.btn {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: darkgreen;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: green;
+}
+
+/* Success message */
+#success-msg {
+    margin-top: 15px;
+    color: green;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Venue section */
+.venue {
+    background: linear-gradient(to right, #cce5ff, #ffffff);
+}

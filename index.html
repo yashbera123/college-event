@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My College Event</title>
+
+    <!-- INTERNAL CSS -->
+    <style>
+        /* Element selector */
+        p {
+            font-size: 16px;
+            color: #333;
+            text-align: justify;
+        }
+
+        /* Class selector */
+        .section {
+            padding: 20px;
+            margin: 20px;
+            border-radius: 10px;
+        }
+
+        /* ID selector */
+        #about {
+            background-color: #f2f2f2;
+        }
+    </style>
+
+    <!-- EXTERNAL CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- INLINE CSS -->
+    <h1 style="color: darkblue; text-align: center;">
+        My College Event
+    </h1>
+
+    <!-- HOME SECTION -->
+    <div class="section home">
+        <h2 class="heading">Annual Tech Fest 2025</h2>
+
+        <div class="home-content">
+            <div class="home-text">
+                <p>
+                    Our college proudly presents the <strong>Annual Tech Fest 2025</strong>, a
+                    celebration of innovation, creativity, and technology. The event provides
+                    a platform for students to showcase their technical skills and creative ideas.
+                </p>
+
+                <p>
+                    The Tech Fest encourages collaboration, teamwork, and problem-solving
+                    through competitions, workshops, and exhibitions. Students from various
+                    departments actively participate every year.
+                </p>
+
+                <p>
+                    This event also helps students gain exposure to emerging technologies
+                    and industry trends, making it a valuable learning experience.
+                </p>
+            </div>
+
+            <div class="home-image">
+                <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1"
+                     alt="College Event">
+            </div>
+        </div>
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <div id="about" class="section">
+        <h3>About the Event</h3>
+        <p>
+            The Annual Tech Fest is organized every year to promote technical excellence
+            and innovation among students. It brings together talent, ideas, and enthusiasm
+            under one roof.
+        </p>
+    </div>
+
+    <!-- EVENTS LIST -->
+    <div class="section events">
+        <h3>Events List</h3>
+        <ul>
+            <li>Coding Challenge</li>
+            <li>Project Expo</li>
+            <li>Quiz Competition</li>
+            <li>Paper Presentation</li>
+            <li>Technical Workshops</li>
+        </ul>
+    </div>
+
+    <!-- STUDENT REGISTRATION -->
+    <div class="section register">
+        <h3>Student Event Registration</h3>
+
+        <form onsubmit="registerEvent(event)">
+            <label>Student Name</label>
+            <input type="text" required>
+
+            <label>Roll Number</label>
+            <input type="text" required>
+
+            <label>Select Events</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox"> Coding Challenge</label>
+                <label><input type="checkbox"> Project Expo</label>
+                <label><input type="checkbox"> Quiz Competition</label>
+                <label><input type="checkbox"> Paper Presentation</label>
+                <label><input type="checkbox"> Technical Workshop</label>
+            </div>
+
+            <button type="submit" class="btn">Register</button>
+        </form>
+
+        <p id="success-msg"></p>
+    </div>
+
+    <!-- VENUE SECTION -->
+    <div class="section venue">
+        <h3>Venue & Date</h3>
+        <p>
+            📍 College Auditorium <br>
+            📅 25th March 2025
+        </p>
+
+        <img src="https://images.unsplash.com/photo-1503428593586-e225b39bddfe"
+             alt="Auditorium">
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        function registerEvent(e) {
+            e.preventDefault();
+            document.getElementById("success-msg").innerText =
+                "✅ Registration successful! Thank you for participating.";
+        }
+    </script>
+
+</body>
+</html>
